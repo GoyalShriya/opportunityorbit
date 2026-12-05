@@ -1,1 +1,5 @@
-opportunity_id,name,organization,category,location,description,eligibility,deadline,award_amount,estimated_hours,estimated_cost,application_url
+
+opportunity_id,name,provider,url,type,deadline,award_amount_usd,stipend_or_hourly_wage,cost_to_participate_usd,application_hours_est,min_gpa,education_levels,fields,location_requirement,open_regardless_of_citizenship,requires_fafsa,requires_essay,requires_transcript,recommendations_required,first_gen_or_income_priority,target_occupation_soc,source_checked_date
+TEST001,Test FAFSA Scholarship,Example Foundation,https://example.org/scholarship,scholarship,2027-03-01,5000,0,0,2,2.5,Undergraduate,All,Illinois,true,true,false,false,0,true,,2026-12-05
+TEST002,Test Essay Scholarship,Example Education Fund,https://example.org/essay,scholarship,2027-04-01,3000,0,0,4,2.0,Undergraduate,All,Illinois,true,false,true,false,0,true,,2026-12-05
+TEST003,Test General Scholarship,Example Learning Foundation,https://example.org/general,scholarship,2027-05-01,1500,0,0,1,2.0,Undergraduate,All,Illinois,true,false,false,false,0,false,,2026-12-05
